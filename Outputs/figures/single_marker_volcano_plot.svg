@@ -45,11 +45,11 @@
 <circle cx='89.71' cy='119.14' r='2.49' style='stroke-width: 0.71; stroke: #FF0000; fill: #FF0000;' />
 <circle cx='99.99' cy='119.54' r='2.49' style='stroke-width: 0.71; stroke: #FF0000; fill: #FF0000;' />
 <circle cx='85.92' cy='121.87' r='2.49' style='stroke-width: 0.71; stroke: #FF0000; fill: #FF0000;' />
+<circle cx='121.64' cy='149.74' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
 <circle cx='120.56' cy='155.32' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
-<circle cx='126.48' cy='157.39' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
 <circle cx='141.88' cy='173.92' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
+<circle cx='133.10' cy='176.94' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
 <circle cx='126.15' cy='179.51' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
-<circle cx='137.53' cy='183.30' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
 <circle cx='387.16' cy='184.01' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
 <circle cx='150.11' cy='186.81' r='2.49' style='stroke-width: 0.71; stroke: #7F7F7F; fill: #7F7F7F;' />
 <circle cx='378.07' cy='193.87' r='2.49' style='stroke-width: 0.71; stroke: #7F7F7F; fill: #7F7F7F;' />
@@ -70,26 +70,25 @@
 <circle cx='258.23' cy='320.50' r='2.49' style='stroke-width: 0.71; stroke: #7F7F7F; fill: #7F7F7F;' />
 <circle cx='264.54' cy='325.58' r='2.49' style='stroke-width: 0.71; stroke: #7F7F7F; fill: #7F7F7F;' />
 <circle cx='267.10' cy='327.44' r='2.49' style='stroke-width: 0.71; stroke: #7F7F7F; fill: #7F7F7F;' />
-<line x1='78.73' y1='99.48' x2='90.90' y2='104.71' style='stroke-width: 1.07;' />
-<line x1='133.47' y1='125.92' x2='117.00' y2='118.74' style='stroke-width: 1.07;' />
-<line x1='101.52' y1='129.63' x2='100.15' y2='120.60' style='stroke-width: 1.07;' />
-<line x1='71.80' y1='125.89' x2='84.75' y2='122.20' style='stroke-width: 1.07;' />
-<text x='42.76' y='12.76' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='47.84px' lengthAdjust='spacingAndGlyphs'>Nasal IgG RBD</text>
-<text x='59.32' y='25.34' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='37.72px' lengthAdjust='spacingAndGlyphs'>Nasal IgG S</text>
-<text x='72.45' y='88.73' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='39.27px' lengthAdjust='spacingAndGlyphs'>Serum IgA S</text>
-<text x='124.28' y='99.99' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='49.39px' lengthAdjust='spacingAndGlyphs'>Serum IgA RBD</text>
-<text x='53.20' y='101.53' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='47.45px' lengthAdjust='spacingAndGlyphs'>Nasal IgG NTD</text>
-<text x='139.61' y='115.74' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='36.95px' lengthAdjust='spacingAndGlyphs'>Nasal IgA N</text>
-<text x='155.10' y='128.80' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='39.66px' lengthAdjust='spacingAndGlyphs'>Serum IgA N</text>
-<text x='65.12' y='114.75' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='40.42px' lengthAdjust='spacingAndGlyphs'>Serum IgG S</text>
-<text x='101.54' y='136.44' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='49.00px' lengthAdjust='spacingAndGlyphs'>Serum IgA NTD</text>
-<text x='44.73' y='128.63' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='50.55px' lengthAdjust='spacingAndGlyphs'>Serum IgG RBD</text>
-<text x='113.05' y='150.57' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='73.80px' lengthAdjust='spacingAndGlyphs'>ACE 2 inhibition Wuhan</text>
-<text x='110.60' y='167.06' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='46.69px' lengthAdjust='spacingAndGlyphs'>Nasal IgA RBD</text>
-<text x='158.89' y='169.03' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='35.39px' lengthAdjust='spacingAndGlyphs'>ELISpot S1</text>
-<text x='96.41' y='179.78' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='50.16px' lengthAdjust='spacingAndGlyphs'>Serum IgG NTD</text>
-<text x='146.83' y='194.15' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='36.56px' lengthAdjust='spacingAndGlyphs'>Nasal IgA S</text>
-<text x='377.09' y='194.53' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='50.55px' lengthAdjust='spacingAndGlyphs'>Serum IgM NTD</text>
+<line x1='80.72' y1='99.88' x2='90.92' y2='104.68' style='stroke-width: 1.07;' />
+<line x1='134.12' y1='126.48' x2='116.99' y2='118.75' style='stroke-width: 1.07;' />
+<line x1='74.44' y1='124.51' x2='84.73' y2='122.14' style='stroke-width: 1.07;' />
+<text x='61.83' y='25.51' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='47.84px' lengthAdjust='spacingAndGlyphs'>Nasal IgG RBD</text>
+<text x='40.16' y='41.34' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='37.72px' lengthAdjust='spacingAndGlyphs'>Nasal IgG S</text>
+<text x='74.93' y='88.64' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='39.27px' lengthAdjust='spacingAndGlyphs'>Serum IgA S</text>
+<text x='125.39' y='100.91' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='49.39px' lengthAdjust='spacingAndGlyphs'>Serum IgA RBD</text>
+<text x='55.19' y='101.82' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='47.45px' lengthAdjust='spacingAndGlyphs'>Nasal IgG NTD</text>
+<text x='139.43' y='115.69' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='36.95px' lengthAdjust='spacingAndGlyphs'>Nasal IgA N</text>
+<text x='155.74' y='129.37' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='39.66px' lengthAdjust='spacingAndGlyphs'>Serum IgA N</text>
+<text x='66.76' y='114.35' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='40.42px' lengthAdjust='spacingAndGlyphs'>Serum IgG S</text>
+<text x='104.06' y='131.80' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='49.00px' lengthAdjust='spacingAndGlyphs'>Serum IgA NTD</text>
+<text x='47.37' y='127.11' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='50.55px' lengthAdjust='spacingAndGlyphs'>Serum IgG RBD</text>
+<text x='131.97' y='145.09' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='46.69px' lengthAdjust='spacingAndGlyphs'>Nasal IgA RBD</text>
+<text x='79.02' y='159.58' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='73.80px' lengthAdjust='spacingAndGlyphs'>ACE 2 inhibition Wuhan</text>
+<text x='154.89' y='169.16' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='35.39px' lengthAdjust='spacingAndGlyphs'>ELISpot S1</text>
+<text x='111.39' y='172.20' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='36.56px' lengthAdjust='spacingAndGlyphs'>Nasal IgA S</text>
+<text x='117.47' y='189.86' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='50.16px' lengthAdjust='spacingAndGlyphs'>Serum IgG NTD</text>
+<text x='376.90' y='178.32' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='50.55px' lengthAdjust='spacingAndGlyphs'>Serum IgM NTD</text>
 <line x1='267.93' y1='342.91' x2='267.93' y2='2.49' style='stroke-width: 0.64; stroke-dasharray: 4.00,4.00; stroke-linecap: butt;' />
 </g>
 <g clip-path='url(#cpMC4wMHw1MDQuMDB8MC4wMHwzNjAuMDA=)'>

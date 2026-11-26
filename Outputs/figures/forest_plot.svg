@@ -45,11 +45,11 @@
 <circle cx='198.00' cy='122.23' r='2.49' style='stroke-width: 0.71; stroke: #FF0000; fill: #FF0000;' />
 <circle cx='202.36' cy='137.98' r='2.49' style='stroke-width: 0.71; stroke: #FF0000; fill: #FF0000;' />
 <circle cx='196.39' cy='153.74' r='2.49' style='stroke-width: 0.71; stroke: #FF0000; fill: #FF0000;' />
-<circle cx='211.09' cy='169.49' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
-<circle cx='213.60' cy='185.25' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
+<circle cx='211.55' cy='169.49' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
+<circle cx='211.09' cy='185.25' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
 <circle cx='220.14' cy='201.00' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
-<circle cx='213.46' cy='216.76' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
-<circle cx='218.29' cy='232.51' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
+<circle cx='216.41' cy='216.76' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
+<circle cx='213.46' cy='232.51' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
 <circle cx='324.26' cy='248.27' r='2.49' style='stroke-width: 0.71; stroke: #FFA500; fill: #FFA500;' />
 <circle cx='223.63' cy='264.02' r='2.49' style='stroke-width: 0.71; stroke: #7F7F7F; fill: #7F7F7F;' />
 <circle cx='320.40' cy='279.78' r='2.49' style='stroke-width: 0.71; stroke: #7F7F7F; fill: #7F7F7F;' />
@@ -100,21 +100,21 @@
 <polyline points='258.69,155.31 258.69,152.16 ' style='stroke-width: 1.07; stroke: #FF0000; stroke-linecap: butt;' />
 <polyline points='258.69,153.74 116.39,153.74 ' style='stroke-width: 1.07; stroke: #FF0000; stroke-linecap: butt;' />
 <polyline points='116.39,155.31 116.39,152.16 ' style='stroke-width: 1.07; stroke: #FF0000; stroke-linecap: butt;' />
-<polyline points='266.83,171.07 266.83,167.92 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
-<polyline points='266.83,169.49 142.78,169.49 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
-<polyline points='142.78,171.07 142.78,167.92 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
-<polyline points='267.51,186.82 267.51,183.67 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
-<polyline points='267.51,185.25 149.40,185.25 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
-<polyline points='149.40,186.82 149.40,183.67 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='265.88,171.07 265.88,167.92 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='265.88,169.49 146.32,169.49 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='146.32,171.07 146.32,167.92 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='266.83,186.82 266.83,183.67 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='266.83,185.25 142.78,185.25 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='142.78,186.82 142.78,183.67 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
 <polyline points='271.17,202.58 271.17,199.43 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
 <polyline points='271.17,201.00 163.69,201.00 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
 <polyline points='163.69,202.58 163.69,199.43 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
-<polyline points='272.25,218.33 272.25,215.18 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
-<polyline points='272.25,216.76 144.53,216.76 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
-<polyline points='144.53,218.33 144.53,215.18 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
-<polyline points='273.25,234.09 273.25,230.94 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
-<polyline points='273.25,232.51 153.66,232.51 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
-<polyline points='153.66,234.09 153.66,230.94 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='271.76,218.33 271.76,215.18 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='271.76,216.76 150.82,216.76 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='150.82,218.33 150.82,215.18 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='272.25,234.09 272.25,230.94 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='272.25,232.51 144.53,232.51 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
+<polyline points='144.53,234.09 144.53,230.94 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
 <polyline points='384.75,249.84 384.75,246.69 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
 <polyline points='384.75,248.27 273.85,248.27 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
 <polyline points='273.85,249.84 273.85,246.69 ' style='stroke-width: 1.07; stroke: #FFA500; stroke-linecap: butt;' />
@@ -199,11 +199,11 @@
 <text x='76.29' y='282.28' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='41.20px' lengthAdjust='spacingAndGlyphs'>Serum IgM N</text>
 <text x='76.29' y='266.53' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='45.50px' lengthAdjust='spacingAndGlyphs'>ELISpot ORF7</text>
 <text x='76.29' y='250.77' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='50.55px' lengthAdjust='spacingAndGlyphs'>Serum IgM NTD</text>
-<text x='76.29' y='235.02' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='36.56px' lengthAdjust='spacingAndGlyphs'>Nasal IgA S</text>
-<text x='76.29' y='219.26' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='50.16px' lengthAdjust='spacingAndGlyphs'>Serum IgG NTD</text>
+<text x='76.29' y='235.02' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='50.16px' lengthAdjust='spacingAndGlyphs'>Serum IgG NTD</text>
+<text x='76.29' y='219.26' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='36.56px' lengthAdjust='spacingAndGlyphs'>Nasal IgA S</text>
 <text x='76.29' y='203.51' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='35.39px' lengthAdjust='spacingAndGlyphs'>ELISpot S1</text>
-<text x='76.29' y='187.75' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='46.69px' lengthAdjust='spacingAndGlyphs'>Nasal IgA RBD</text>
-<text x='76.29' y='172.00' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='73.80px' lengthAdjust='spacingAndGlyphs'>ACE 2 inhibition Wuhan</text>
+<text x='76.29' y='187.75' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='73.80px' lengthAdjust='spacingAndGlyphs'>ACE 2 inhibition Wuhan</text>
+<text x='76.29' y='172.00' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='46.69px' lengthAdjust='spacingAndGlyphs'>Nasal IgA RBD</text>
 <text x='76.29' y='156.24' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='50.55px' lengthAdjust='spacingAndGlyphs'>Serum IgG RBD</text>
 <text x='76.29' y='140.49' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='49.00px' lengthAdjust='spacingAndGlyphs'>Serum IgA NTD</text>
 <text x='76.29' y='124.73' text-anchor='end' style='font-size: 7.00px; font-family: "Arial";' textLength='40.42px' lengthAdjust='spacingAndGlyphs'>Serum IgG S</text>
