@@ -83,20 +83,20 @@
 <text transform='translate(33.59,101.16) rotate(-90)' text-anchor='middle' style='font-size: 7.00px; font-family: "Arial";' textLength='31.52px' lengthAdjust='spacingAndGlyphs'>Sensitivity</text>
 <rect x='246.42' y='55.47' width='157.01' height='91.38' style='stroke-width: 0.48; stroke: none; fill: #FFFFFF;' />
 <rect x='248.91' y='57.96' width='42.52' height='17.28' style='stroke-width: 0.48; stroke: none; fill: #FFFFFF;' />
-<line x1='253.16' y1='66.60' x2='287.17' y2='66.60' style='stroke-width: 1.07; stroke: #737373; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<line x1='253.16' y1='66.60' x2='287.17' y2='66.60' style='stroke-width: 1.07; stroke: #0072B2; stroke-linecap: butt;' />
 <rect x='248.91' y='75.24' width='42.52' height='17.28' style='stroke-width: 0.48; stroke: none; fill: #FFFFFF;' />
-<line x1='253.16' y1='83.88' x2='287.17' y2='83.88' style='stroke-width: 1.07; stroke: #E69F00; stroke-linecap: butt;' />
+<line x1='253.16' y1='83.88' x2='287.17' y2='83.88' style='stroke-width: 1.07; stroke: #D55E00; stroke-linecap: butt;' />
 <rect x='248.91' y='92.52' width='42.52' height='17.28' style='stroke-width: 0.48; stroke: none; fill: #FFFFFF;' />
-<line x1='253.16' y1='101.16' x2='287.17' y2='101.16' style='stroke-width: 1.07; stroke: #0072B2; stroke-linecap: butt;' />
+<line x1='253.16' y1='101.16' x2='287.17' y2='101.16' style='stroke-width: 1.07; stroke: #CC79A7; stroke-linecap: butt;' />
 <rect x='248.91' y='109.80' width='42.52' height='17.28' style='stroke-width: 0.48; stroke: none; fill: #FFFFFF;' />
-<line x1='253.16' y1='118.44' x2='287.17' y2='118.44' style='stroke-width: 1.07; stroke: #CC79A7; stroke-linecap: butt;' />
+<line x1='253.16' y1='118.44' x2='287.17' y2='118.44' style='stroke-width: 1.07; stroke: #E69F00; stroke-linecap: butt;' />
 <rect x='248.91' y='127.08' width='42.52' height='17.28' style='stroke-width: 0.48; stroke: none; fill: #FFFFFF;' />
-<line x1='253.16' y1='135.72' x2='287.17' y2='135.72' style='stroke-width: 1.07; stroke: #D55E00; stroke-linecap: butt;' />
-<text x='293.92' y='68.39' style='font-size: 5.00px; font-family: "Arial";' textLength='77.70px' lengthAdjust='spacingAndGlyphs'>Dose only: AUC = 0.71 (0.65–0.74)</text>
-<text x='293.92' y='85.67' style='font-size: 5.00px; font-family: "Arial";' textLength='101.19px' lengthAdjust='spacingAndGlyphs'>Dose + Serum IgA N: AUC = 0.75 (0.69–0.79)</text>
-<text x='293.92' y='102.95' style='font-size: 5.00px; font-family: "Arial";' textLength='107.02px' lengthAdjust='spacingAndGlyphs'>Dose + Nasal IgG RBD: AUC = 0.80 (0.76–0.84)</text>
-<text x='293.92' y='120.23' style='font-size: 5.00px; font-family: "Arial";' textLength='99.23px' lengthAdjust='spacingAndGlyphs'>Dose + Nasal IgA N: AUC = 0.75 (0.66–0.80)</text>
-<text x='293.92' y='137.51' style='font-size: 5.00px; font-family: "Arial";' textLength='78.53px' lengthAdjust='spacingAndGlyphs'>Full model: AUC = 0.79 (0.72–0.84)</text>
+<line x1='253.16' y1='135.72' x2='287.17' y2='135.72' style='stroke-width: 1.07; stroke: #737373; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<text x='293.92' y='68.39' style='font-size: 5.00px; font-family: "Arial";' textLength='107.02px' lengthAdjust='spacingAndGlyphs'>Dose + Nasal IgG RBD: AUC = 0.80 (0.76–0.84)</text>
+<text x='293.92' y='85.67' style='font-size: 5.00px; font-family: "Arial";' textLength='78.53px' lengthAdjust='spacingAndGlyphs'>Full model: AUC = 0.79 (0.72–0.84)</text>
+<text x='293.92' y='102.95' style='font-size: 5.00px; font-family: "Arial";' textLength='99.23px' lengthAdjust='spacingAndGlyphs'>Dose + Nasal IgA N: AUC = 0.75 (0.66–0.80)</text>
+<text x='293.92' y='120.23' style='font-size: 5.00px; font-family: "Arial";' textLength='101.19px' lengthAdjust='spacingAndGlyphs'>Dose + Serum IgA N: AUC = 0.75 (0.69–0.79)</text>
+<text x='293.92' y='137.51' style='font-size: 5.00px; font-family: "Arial";' textLength='77.70px' lengthAdjust='spacingAndGlyphs'>Dose only: AUC = 0.71 (0.65–0.74)</text>
 </g>
 </g>
 </svg>

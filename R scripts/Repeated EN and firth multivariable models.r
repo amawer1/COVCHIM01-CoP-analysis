@@ -7,7 +7,6 @@ library(glmnet)
 library(logistf)
 library(ComplexHeatmap)
 library(grid)
-library(ggplot2)
 library(pROC)
 library(purrr)
 
@@ -186,7 +185,7 @@ cat(
 
 #Marker selection frequency analysis ----------------------------
 
-# Count number of failed (empty) runs
+# Count number of failed (dose but no immune markers selected) runs
 
 base_vars <- c("Dose_numeric")
 
@@ -447,8 +446,7 @@ ComplexHeatmap::draw(
 
 # Firth regression on selected markers --------------------------------------
 
-# Nasal IgG S has been removed due to extreme collinearity
-# with Nasal IgG RBD.
+# Nasal IgG S has been removed due to extreme collinearity with Nasal IgG RBD.
 
 top_model <- logistf(
   Quantifiable_shedding ~
@@ -676,7 +674,7 @@ for (r in seq_len(n_repeats)) {
       train_idx <- which(fold_id != fold)
       test_idx  <- which(fold_id == fold)
       
-      # Firth regression: training data only
+      # Firth regression
       
       fit <- tryCatch(
         
@@ -807,7 +805,13 @@ print(
 
 
 # All five models
-plot_models <- names(cv_models)
+plot_models <- c(
+  "Dose + Nasal IgG RBD",
+  "Full model",
+  "Dose + Nasal IgA N",
+  "Dose + Serum IgA N",
+  "Dose only"
+)
 
 
 

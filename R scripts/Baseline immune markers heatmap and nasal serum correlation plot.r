@@ -100,6 +100,13 @@ left_ha <- rowAnnotation(
   )
 )
 
+# Format marker labels
+marker_labels <- colnames(R) %>%
+  str_remove_all("_BL|CoV_2_") %>%
+  str_replace_all("_", " ") %>%
+  str_replace("ACE 2 inhibition Wuhan", "ACE2 inhibition (Wuhan)") %>%
+  str_replace("MNA Victoria", "MNA (Victoria)")
+
 # Plot the correlation heatmap
 ht <- Heatmap(
   R,
@@ -116,8 +123,19 @@ ht <- Heatmap(
   top_annotation = top_ha,
   left_annotation = left_ha,
   
-  show_row_names = FALSE,
-  show_column_names = FALSE,
+  show_row_names = TRUE,
+  show_column_names = TRUE,
+  
+  row_labels = marker_labels,
+  column_labels = marker_labels,
+  
+  row_names_side = "right",
+  column_names_side = "bottom",
+  
+  row_names_gp = gpar(fontsize = 7),
+  column_names_gp = gpar(fontsize = 7),
+  
+  column_names_rot = -60,
   
   border = FALSE,
   rect_gp = gpar(col = NA),
@@ -139,15 +157,15 @@ dir.create("Outputs/figures", recursive = TRUE, showWarnings = FALSE)
 
 svg(
   file = "Outputs/figures/heatmap.svg",
-  width = 8,
+  width = 6.9,
   height = 5
 )
 
 # Draw the heatmap into the SVG file
 ComplexHeatmap::draw(
   ht,
-  heatmap_legend_side = "bottom",
-  annotation_legend_side = "bottom",
+  heatmap_legend_side = "right",
+  annotation_legend_side = "right",
   merge_legends = TRUE,
   newpage = TRUE
 )
@@ -157,8 +175,8 @@ dev.off()
 # Display the heatmap in R
 ComplexHeatmap::draw(
   ht,
-  heatmap_legend_side = "bottom",
-  annotation_legend_side = "bottom",
+  heatmap_legend_side = "right",
+  annotation_legend_side = "right",
   merge_legends = TRUE,
   newpage = TRUE
 )
@@ -317,7 +335,7 @@ make_matched_spearman_scatter <- function(marker_id, Nasal, Serum, data) {
       plot.subtitle = element_text(size = 5),
       axis.text = element_text(size = 5),
       axis.title = element_text(size = 5),
-      legend.position = "bottom",
+      legend.position = "right",
       legend.title = element_text(size = 7),
       legend.text = element_text(size = 5)
     )
@@ -339,7 +357,7 @@ names(matched_scatter_plots_coloured) <- matched_marker_pairs$marker_id
 matched_scatter_plots_combined <- wrap_plots(matched_scatter_plots_coloured, ncol = 4) +
   plot_layout(guides = "collect") &
   theme(
-    legend.position = "bottom",
+    legend.position = "right",
     legend.title = element_text(size = 7),
     legend.text = element_text(size = 5)
   )
@@ -350,7 +368,7 @@ print(matched_scatter_plots_combined)
 ggsave(
   filename = "Outputs/figures/matched_scatter_plots_combined.svg",
   plot = matched_scatter_plots_combined,
-  width = 8,
+  width = 6.9,
   height = 5,
   units = "in"
 )

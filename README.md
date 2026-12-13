@@ -12,7 +12,7 @@ ii) `Repeated EN and firth multivariable models.r`: An R script for performing r
 
 iii) `Single marker logistic regression models.r` An R script for generating additional Volcano and forest plots based on estimated odds ratios following immune marker-specific logistic regression (profile likelihood CIs)
 
-iV) `Ridge regression.r` An R script for peforming ridge regression the anti-spike binding antibody immune markers
+iV) `Ridge regression.r` An R script for performing ridge regression the anti-spike binding antibody immune markers
 
 
 Requirements: 
@@ -36,6 +36,10 @@ All three run `install_packages.R`, which installs any missing packages from CRA
 
 The scripts use paths relative to the repository root, so run them from there, e.g. `Rscript "R scripts/Ridge regression.r"`, or open `COVCHIM01-CoP-analysis.Rproj` in RStudio and source them.
 
+Allow approximately 10-30 minutes to install required packages.
+
+No non-standard hardware is required.
+
 
 Data:
 
@@ -45,3 +49,9 @@ Data are available from the same repository, use Combined_nasal_serum_mastershee
 Expected output:
 
 The scripts reproduce figures 2,3 and 4 available within the manuscript.
+
+
+Expected run time:
+Each script should complete in under 10 minutes.
+
+

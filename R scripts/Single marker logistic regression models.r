@@ -227,3 +227,13 @@ ggsave(
   height = 8,
   units = "in"
 )
+
+#Nasal vs serum IgG RBD
+nasal_serum_model <- glm(Quantifiable_shedding ~ Nasal_IgG_CoV_2_RBD_BL + Serum_IgG_CoV_2_RBD_BL + Dose,
+                         family = binomial,
+                         data = LR_df)
+
+drop1(nasal_serum_model, test = "LRT")
+
+exp(cbind(OR = coef(nasal_serum_model),
+          confint(nasal_serum_model)))
